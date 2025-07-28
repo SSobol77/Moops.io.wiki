@@ -6,7 +6,7 @@
 
 **Demo:** [🚀 Launch Moops CRM on Hugging Face Spaces](https://huggingface.co/spaces/Siergej/Moops)  
 
-**GitHub Repo:** [github.com/ssobol77/Moops](https://github.com/ssobol77/Moops)
+**GitHub Repo:** [github.com/ssobol77/Moops](https://github.com/SSobol77/Moops.io)
 
 ---
 
