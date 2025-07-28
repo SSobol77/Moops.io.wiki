@@ -1,4 +1,4 @@
-<img width="1000" height="600" alt="moops" src="https://github.com/user-attachments/assets/c72ba618-cb1e-4a6b-b388-e2042e62ad2d" />
+<img width="968" height="580" alt="moops" src="https://github.com/user-attachments/assets/c72ba618-cb1e-4a6b-b388-e2042e62ad2d" />
 
 # Moops CRM Assistant — User Manual
 
